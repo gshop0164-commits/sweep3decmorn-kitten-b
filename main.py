@@ -319,6 +319,8 @@ def draw_kitten(cx, floor_y, s, fur, belly, stripe, pose):
         fill_circle(bx, by, int(34 * s), GOLD)
         circle_outline(bx, by, int(22 * s), (214, 148, 30), 3)
         circle_outline(bx, by, int(11 * s), (214, 148, 30), 3)
+        # sparkle star beside the yarn ball, mid-chase
+        draw_star(bx + 46 * s, by - 42 * s, 11, GOLD)
         quad_bezier((bx - 20 * s, by + 22 * s),
                     (hx + 130 * s, floor_y - 30 * s),
                     (hx + 100 * s, hy + 104 * s), 4, (214, 148, 30))
